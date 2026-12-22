@@ -4,7 +4,7 @@ German-qualified lawyer and partner for AI and financial regulation at gunnercoo
 
 ## Evaluate
 
-**[contract-review-eval-harness](https://github.com/sebastianfoerste/contract-review-eval-harness)** scores AI contract reviews against hand-authored NDA, SaaS and DPA answer sets: clause coverage, risk severity, citation grounding and hallucinations. [Playground](https://sebastianfoerste.github.io/contract-review-eval-harness/playground/).
+**[contract-review-eval-harness](https://github.com/sebastianfoerste/contract-review-eval-harness)** scores AI contract reviews against one lawyer's NDA, SaaS and DPA answer sets: clause coverage, risk severity, citation grounding and hallucinations. A blind second annotation is pending. [Playground](https://sebastianfoerste.github.io/contract-review-eval-harness/playground/).
 
 ## Enable and measure
 
