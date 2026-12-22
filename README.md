@@ -1,6 +1,6 @@
 # Sebastian Förste
 
-German-qualified lawyer, partner at gunnercooke, former NLP data scientist. My practice is EU financial regulation.
+German-qualified lawyer and partner for AI and financial regulation at gunnercooke. I build legal AI workflows and measure whether they are right. Former NLP data scientist at Dudenverlag.
 
 ## Evaluate
 
@@ -9,6 +9,7 @@ German-qualified lawyer, partner at gunnercooke, former NLP data scientist. My p
 ## Enable and measure
 
 - **[legal-ai-adoption-dashboard](https://github.com/sebastianfoerste/legal-ai-adoption-dashboard)**: adoption blockers and a product feedback queue.
+- **[Legal AI workshop kit](https://github.com/sebastianfoerste/legal-ai-adoption-dashboard/tree/main/workshop-kit)**: partner briefings in English and German, a 60-minute workshop, a 90-minute associate session, questionnaires and a pilot plan.
 - **[legal-function-operating-system](https://github.com/sebastianfoerste/legal-function-operating-system)**: intake, routing and approvals, with a supervised agent behind a versioned control contract. [Artifacts](https://sebastianfoerste.github.io/legal-function-operating-system/).
 - **[SaaS contracting and DPA playbook](https://github.com/sebastianfoerste/sebastianfoerste/blob/main/public-workbench/saas-contracting-and-dpa-playbook.md)**: MSA deviations, DPAs and transfers, AI model-provider terms and open-source licences.
 - **[Crypto partnership agreements playbook](https://github.com/sebastianfoerste/sebastianfoerste/blob/main/public-workbench/crypto-partnership-agreements-playbook.md)**: an exchange's listing, referral, staking and API agreements.
@@ -30,6 +31,8 @@ All examples are synthetic, except MiCAR register data and the linter's pilot st
 ## Background
 
 Since 2024 I have recruited 25 lateral partners for gunnercooke Germany.
+
+Founded Justify in 2019. With structured intake, decision trees and templates, two lawyers and six paralegals handled 3,000 matters a month.
 
 Admitted in Germany in 2012. Trained at Hengeler Mueller, Freshfields Bruckhaus Deringer, and Cleary Gottlieb. Earlier, Python NLP pipelines as a data scientist at Dudenverlag.
 
