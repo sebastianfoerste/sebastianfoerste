@@ -17,7 +17,7 @@ Article 113 sets the dates, as amended by the Digital Omnibus on AI, Regulation 
 
 - **2 August 2026:** the general application date.
 - **2 December 2027:** the classification rules, requirements and provider and deployer obligations in Chapter III, Sections 1 to 3, apply to Annex III systems (2 August 2028 for Annex I systems).
-- **Already applying:** AI literacy measures for those operating or using AI systems for the firm (Article 4), and the provider duty to ensure that people interacting directly with an AI system are told so, unless it is obvious (Article 50(1)).
+- **Already applying:** the prohibitions in Article 5 (since 2 February 2025; those on AI-generated intimate material without consent and on child sexual abuse material, points (ba) and (bb), since 2 December 2026); AI literacy measures for those operating or using AI systems for the firm (Article 4); the provider duty to ensure that people interacting directly with an AI system are told so, unless it is obvious (Article 50(1)); and the other transparency duties in Article 50(2) to (4), such as marking AI-generated content. Generative systems placed on the market before 2 August 2026 had until 2 December 2026 for that marking (Article 111(4)).
 
 ## What the Act requires
 
@@ -57,12 +57,12 @@ Anthropic open-sourced MCP in November 2024 as "a new standard for connecting AI
 
 Using a general-purpose AI system to credit-score individuals or price life or health policies is a different case: a firm that changes such a system's intended purpose so that it becomes high-risk is treated as its provider (Article 25(1)(c)). Under the Digital Operational Resilience Act (DORA), a bank or insurer in scope that uses information and communication technology (ICT) services under contractual arrangements remains fully responsible for compliance with, and the discharge of, all obligations under DORA and applicable financial services law (Article 28(1)(a)); a model provider will normally belong in the existing ICT third-party risk process.
 
-As of 23 October 2026
+As of 23 October 2026. The dates and Articles 5, 50, 111 and 113 were re-read on 22 December 2026 in the consolidated text of 27 July 2026.
 
 ## Sources
 
 - Regulation (EU) 2024/1689 (Artificial Intelligence Act), cited in its consolidated text of 27 July 2026 (CELEX 02024R1689-20260727): https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/eng. The ELI of the act as published on 12 July 2024, before later amendments: http://data.europa.eu/eli/reg/2024/1689/oj. Provisions relied on beyond those cited in the text: Annex III, point 4; Article 3(3), (4), (11) and (52); Article 6(2); Article 16(a), (c), (f) and (i); Article 17(1)(g) to (i); Article 26(1), (2), (5), (6) and (11); Article 27(1) to (3); Article 43(2); Article 74(7); Article 75(1), first subparagraph, point (a)(iii); Article 79(1); Article 99(6) and (6a); Article 113, second paragraph and third paragraph, points (a) and (c).
-- Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI), OJ L, 2026/1744, 24.7.2026, in force on 27 July 2026, the third day after publication (Article 4); Article 1, points (4) (Article 3, point (14b)), (5) (Article 4), (31) (Article 75), (38) (Article 99(6a)), (39) (Article 111(2) and (4)) and (40) (Article 113, third paragraph, points (a) and (c)). http://data.europa.eu/eli/reg/2026/1744/oj
+- Regulation (EU) 2026/1744 of 8 July 2026 (Digital Omnibus on AI), OJ L, 2026/1744, 24.7.2026, in force on 27 July 2026, the third day after publication (Article 4); Article 1, points (4) (Article 3, point (14b)), (5) (Article 4), (7) (Article 5(1), first subparagraph, points (ba) and (bb), and Article 5(1a) and (1b)), (31) (Article 75), (38) (Article 99(6a)), (39) (Article 111(2) and (4)) and (40) (Article 113, third paragraph, points (a) and (c)). http://data.europa.eu/eli/reg/2026/1744/oj
 - Council of the EU, press release on the final adoption of the Digital Omnibus on AI, 29 June 2026. https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/
 - European Parliament, "AI Act: EP approves simplification measures and 'nudifier' app ban", 16 June 2026 (ref. 20260611IPR45207). It says "Obligations on high-risk AI systems will apply" from the new dates; the operative text, Article 113, third paragraph, point (c), moves only Chapter III, Sections 1 to 3. https://www.europarl.europa.eu/news/en/press-room/20260611IPR45207/
 - Regulation (EU) 2016/679 (General Data Protection Regulation), Article 4(4). http://data.europa.eu/eli/reg/2016/679/oj

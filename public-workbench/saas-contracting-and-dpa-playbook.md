@@ -56,7 +56,7 @@ Every review starts with structured facts rather than a free-form email thread.
 | --- | --- | --- |
 | Controller or processor role | Is the SaaS provider processing customer personal data only on documented instructions? | Mixed purposes, analytics reuse, training use or independent product improvement |
 | Special category data | Does the workflow process Art. 9 GDPR data? | Health, biometric, union, ethnicity or inferred sensitive data |
-| International transfers | Are SCCs, transfer impact assessment and subprocessor locations documented? | Non-EEA subprocessors, remote support outside the EEA or customer requires data residency |
+| International transfers | Does an adequacy decision cover the destination and the recipient (Art. 45 GDPR; for the United States, only organisations on the Data Privacy Framework List)? If not, is an Art. 46 safeguard such as SCCs documented, with a transfer impact assessment? Are subprocessor locations listed? | Non-EEA subprocessors, remote support outside the EEA or customer requires data residency |
 | Deletion and return | Can deletion SLAs match technical architecture? | Indefinite retention, backups outside policy or model-provider retention conflict |
 | Subprocessors | Are subprocessors listed and change notice periods operationally realistic? | Customer approval right over every subprocessor or audit rights over subprocessor systems |
 
@@ -125,7 +125,7 @@ A matter should be blocked from self-serve approval if any of the following are 
   "approvalRequired": ["legal", "DPO", "security", "product_owner"],
   "blockers": [
     "Resolve AI provider retention and training position before signature.",
-    "Confirm SCCs and subprocessor locations for non-EEA processing.",
+    "Confirm the transfer mechanism (adequacy decision, or SCCs or another Art. 46 safeguard) and subprocessor locations for non-EEA processing.",
     "Narrow uncapped liability request to a negotiated security/privacy super-cap."
   ],
   "fallbackPositions": [
@@ -134,7 +134,7 @@ A matter should be blocked from self-serve approval if any of the following are 
     "Use controlled subprocessor notice instead of individual approval right."
   ],
   "evidenceToCollect": [
-    "Current DPA and SCC module.",
+    "Current DPA and transfer mechanism, with the SCC module where SCCs are used.",
     "AI provider data-use terms.",
     "Security report and subprocessor list.",
     "Open-source bill of materials."
@@ -185,7 +185,7 @@ Summary:
 
 - Risk level: high.
 - Main blocker: missing subprocessor list and unclear non-EEA support access.
-- Transfer position: SCCs and transfer impact assessment evidence required before approval.
+- Transfer position: evidence of an adequacy decision covering the recipient, or of SCCs or another Art. 46 safeguard with a transfer impact assessment, required before approval.
 - Data position: special category data is possible because free-text customer fields may include health-related notes.
 
 Deterministic findings:
@@ -197,7 +197,7 @@ Deterministic findings:
 Evidence required:
 
 - Subprocessor list with location, service function and change notice period.
-- SCC module and transfer impact assessment summary.
+- Transfer mechanism: the adequacy decision relied on, or the SCC module and transfer impact assessment summary.
 - Retention and deletion description covering backups.
 - Product statement on whether special-category data is expected, blocked or technically possible.
 
@@ -243,9 +243,9 @@ Approval state:
 
 ## Integration with legal-function-operating-system
 
-This playbook defines the legal judgment structure. [legal-function-operating-system](https://github.com/sebastianfoerste/legal-function-operating-system) turns the same structure into executable intake, deterministic risk, an approval matrix and board reporting; [dpa-and-data-transfer-review](https://github.com/sebastianfoerste/dpa-and-data-transfer-review) runs the clause-level DPA checks.
+This playbook defines the legal judgment structure. [legal-function-operating-system](https://github.com/sebastianfoerste/legal-function-operating-system) runs the same kind of workflow: executable intake, deterministic risk (request type, contract value, personal data, non-EEA transfers and uncapped liability), an approval matrix and board reporting. The review gate described above is not implemented there: no rule blocks a request because of model training, retention, open-source licences, special category data or a regulated customer. [dpa-and-data-transfer-review](https://github.com/sebastianfoerste/dpa-and-data-transfer-review) runs the clause-level DPA checks.
 
-Suggested mapping:
+Suggested mapping for a rule that would have to be added; the route and rule names are not in that repository yet:
 
 ```yaml
 playbook_issue: ai_provider_training
@@ -264,7 +264,7 @@ evidence:
   - subprocessor_list
 ```
 
-Use the playbook to agree the position. Use the operating system to make the position visible in intake, tests, board risk register, evidence requests and audit trail.
+Use the playbook to agree the position. Once such a rule exists, the operating system can make the position visible in intake, tests, board risk register, evidence requests and audit trail.
 
 ## Human review notice
 
